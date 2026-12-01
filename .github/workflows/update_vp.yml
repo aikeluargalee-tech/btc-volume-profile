@@ -41,5 +41,5 @@ jobs:
             exit 0
           fi
           git commit -m "vp data: $(date -u +%FT%TZ)"
-          git pull --rebase -X theirs origin master || true
-          git push origin HEAD:master
+          git pull --rebase -X theirs origin main || true
+          git push origin HEAD:main
