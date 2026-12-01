@@ -2,7 +2,7 @@
   "schema_version": "3.1",
   "vp_card": {
     "schema_version": "3.1",
-    "btc_price": 61272,
+    "btc_price": 61271,
     "poc": 59350,
     "vah": 60650,
     "val": 58750,
@@ -37,8 +37,8 @@
     "size_recommendation": "STANDARD",
     "amt_lockout": false,
     "profile_window_hours": 168,
-    "last_updated": "2026-12-01T10:46:07.393630+00:00",
-    "generated_at": "2026-12-01T10:46:07.393630+00:00",
+    "last_updated": "2026-12-01T10:52:30.321141+00:00",
+    "generated_at": "2026-12-01T10:52:30.321141+00:00",
     "verdict": {
       "verdict": "BULLISH_ACCEPTANCE",
       "status": "DEVELOPING",
@@ -49,7 +49,7 @@
       "evidence": [
         "Price above VAH +$50 buffer",
         "3+ consecutive 1h closes above VAH",
-        "Spot delta positive (+4.9%)"
+        "Spot delta positive (+4.8%)"
       ],
       "warnings": [],
       "confirmation_needed": [
@@ -62,16 +62,16 @@
     "perp_delta_pct": 0.78,
     "perp_buy_vol": 4684391200,
     "perp_sell_vol": 4611620101,
-    "spot_delta_pct": 4.86,
-    "spot_buy_vol": 14258,
-    "spot_sell_vol": 12936,
-    "oi_current": 34380,
+    "spot_delta_pct": 4.79,
+    "spot_buy_vol": 14284,
+    "spot_sell_vol": 12977,
+    "oi_current": 34421,
     "oi_change_pct": -0.09,
-    "funding_rate": 0.006,
-    "mark_price": 61246,
+    "funding_rate": 0.0058,
+    "mark_price": 61241,
     "noise_buffer": 50,
-    "spot_24h_vol": 27259,
-    "perp_24h_vol": 146079,
+    "spot_24h_vol": 27290,
+    "perp_24h_vol": 146145,
     "data_sources": {
       "spot": "binance_vision",
       "perp": "okx_swap"
@@ -441,47 +441,47 @@
       },
       {
         "price": 60900,
-        "volume": 1574,
+        "volume": 1581,
         "type": "normal"
       },
       {
         "price": 60950,
-        "volume": 1574,
+        "volume": 1581,
         "type": "normal"
       },
       {
         "price": 61000,
-        "volume": 1059,
+        "volume": 1067,
         "type": "normal"
       },
       {
         "price": 61050,
-        "volume": 818,
+        "volume": 825,
         "type": "normal"
       },
       {
         "price": 61100,
-        "volume": 625,
+        "volume": 633,
         "type": "normal"
       },
       {
         "price": 61150,
-        "volume": 407,
+        "volume": 414,
         "type": "normal"
       },
       {
         "price": 61200,
-        "volume": 407,
+        "volume": 414,
         "type": "normal"
       },
       {
         "price": 61250,
-        "volume": 407,
+        "volume": 414,
         "type": "normal"
       },
       {
         "price": 61300,
-        "volume": 508,
+        "volume": 516,
         "type": "normal"
       },
       {
