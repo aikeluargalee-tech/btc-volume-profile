@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Volume Profile V3.1 Sentinel — BTC Market Structure</title>
-  <link rel="stylesheet" href="css/vp-card.css?v=10" />
+  <link rel="stylesheet" href="css/vp-card.css?v=11" />
   <style>
     /* ── Base ──────────────────────────────── */
     body {
@@ -418,7 +418,7 @@
         <div class="howto-step">
           <span class="step-num">3</span>
           <span class="step-text">
-            <strong>Read the Pills</strong> — Strategy Bias (FADE, FOLLOW, WAIT) is your cheat sheet. Probability Tier tells you how confident the signal is. AMT Lockout warns if the aggressive trading bot is active.
+            <strong>Check the Verdict &amp; Flow</strong> — The Verdict Banner, Setup Confidence score, Evidence/Warnings, and order-flow bar (Spot Δ, Perp Δ, OI Δ, Funding, Developing POC) show whether volume and derivatives confirm the move.
           </span>
         </div>
         <div class="howto-step">
@@ -451,13 +451,13 @@
 
       <p class="faq-q">How often does the data update?</p>
       <p class="faq-a">
-        The card refreshes <strong>every 60 seconds</strong> automatically. Each session creates a new volume profile, so levels reset daily around the New York open (9:30 AM ET).
+        The dashboard polls for fresh data <strong>every 60 seconds</strong>. Levels are computed from a <strong>rolling 168-hour (7-day)</strong> hourly Volume Profile in $50 price bins, continuously shifting as each new hourly candle completes.
       </p>
     </div>
 
   </section>
 
-  <script src="js/vp-chart.js?v=10"></script>
-  <script src="js/vp-card.js?v=10"></script>
+  <script src="js/vp-chart.js?v=11"></script>
+  <script src="js/vp-card.js?v=11"></script>
 </body>
 </html>

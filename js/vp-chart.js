@@ -36,7 +36,7 @@ function renderVPChart(raw, containerId = 'vp-chart-container') {
 
   for (let i = 0; i < sortedBins.length; i += step) {
     let stepVol = 0;
-    let stepPrice = 0;
+    let stepPrice = Number(sortedBins[i].price);
     let highestPriorityType = 'lvn';
     let highestPriority = -1;
 
@@ -47,7 +47,7 @@ function renderVPChart(raw, containerId = 'vp-chart-container') {
         stepVol = vol;
         stepPrice = Number(bin.price);
       }
-      
+
       const type = bin.type || 'normal';
       const priority = TYPE_PRIORITY[type] || 0;
       if (priority > highestPriority) {
@@ -67,21 +67,37 @@ function renderVPChart(raw, containerId = 'vp-chart-container') {
   const vols = groupedBars.map(b => b.volume).filter(v => Number.isFinite(v) && v > 0);
   const maxVol = vols.length ? Math.max(...vols) : 1;
 
-  // Render NOW marker/pointer if btc_price is within range
-  const btcNow = vpCard?.btc_price || null;
+  // Render NOW marker/pointer (pinned to edge if price broke outside histogram range)
+  const btcNow = vpCard?.btc_price ?? null;
   const getBoundedPct = (price) => {
     const rawPct = ((Number(price) - minPrice) / range) * 100;
     return Math.max(3, Math.min(97, rawPct));
   };
 
   let nowHtml = '';
-  if (btcNow && btcNow >= minPrice && btcNow <= maxPrice) {
-    const nowPct = getBoundedPct(btcNow);
-    nowHtml = `
-      <div class="vp-now-marker" style="left: ${nowPct}%">
-        ▼ NOW ($${Math.round(btcNow).toLocaleString()})
-      </div>
-    `;
+  if (btcNow != null && Number.isFinite(Number(btcNow))) {
+    const numPrice = Number(btcNow);
+    const roundedLabel = `$${Math.round(numPrice).toLocaleString()}`;
+    if (numPrice < minPrice) {
+      nowHtml = `
+        <div class="vp-now-marker vp-now-marker--left" style="left: 0%">
+          ◀ NOW (${roundedLabel})
+        </div>
+      `;
+    } else if (numPrice > maxPrice) {
+      nowHtml = `
+        <div class="vp-now-marker vp-now-marker--right" style="right: 0%">
+          NOW (${roundedLabel}) ▶
+        </div>
+      `;
+    } else {
+      const nowPct = getBoundedPct(numPrice);
+      nowHtml = `
+        <div class="vp-now-marker" style="left: ${nowPct}%">
+          ▼ NOW (${roundedLabel})
+        </div>
+      `;
+    }
   }
 
   let chartHtml = `
@@ -115,7 +131,7 @@ function renderVPChart(raw, containerId = 'vp-chart-container') {
     labels.push({ name: 'VAH', pct: getBoundedPct(vpCard.vah), colorClass: 'vah', price: vpCard.vah });
   }
 
-  // Sort labels left-to-right to staggered assignment
+  // Sort labels left-to-right for staggered assignment
   labels.sort((a, b) => a.pct - b.pct);
 
   // Stagger overlapping labels horizontally (using vertical rows)
@@ -182,9 +198,12 @@ function renderVPChart(raw, containerId = 'vp-chart-container') {
 
   // Info label
   const totalVol = bins.reduce((sum, b) => sum + Number(b.volume), 0);
+  const volLabel = totalVol >= 1000
+    ? `${(totalVol / 1000).toFixed(1)}K BTC`
+    : `${totalVol.toFixed(1)} BTC`;
   chartHtml += `
     <div class="vp-chart-info-label">
-      ${bins.length} bins · bin size $${bin_size} · ${(totalVol / 1000).toFixed(1)}K total volume
+      ${bins.length} bins · bin size $${bin_size} · ${volLabel} total volume
     </div>
   `;
 

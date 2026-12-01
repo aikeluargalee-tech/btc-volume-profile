@@ -14,7 +14,16 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 14px;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.vp-card___header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
 .vp-cardtitle {
@@ -27,6 +36,44 @@
 .vp-card___updated {
   font-size: 10px;
   color: #4b5563;
+}
+
+/* ── Context strip & pills ────────────────────── */
+.vp-context-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.vp-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: #d1d5db;
+}
+
+.vp-pill--price {
+  background: #172554;
+  border-color: #1d4ed8;
+  color: #93c5fd;
+}
+
+.vp-pill--shape-D { border-color: #2563eb; color: #60a5fa; }
+.vp-pill--shape-P { border-color: #059669; color: #34d399; }
+.vp-pill--shape-b { border-color: #dc2626; color: #f87171; }
+.vp-pill--shape-B { border-color: #7c3aed; color: #a78bfa; }
+
+.vp-pill--stale {
+  background: #451a03;
+  border-color: #b45309;
+  color: #fbbf24;
 }
 
 /* ── Verdict Banner ──────────────────────────── */
@@ -207,7 +254,7 @@
   color: #f9fafb;
 }
 
-/* ── No-trade note ───────────────────────────── */
+/* ── No-trade & Balanced notes ────────────────── */
 .vp-notrade-note {
   background: #1f1a2e;
   border: 1px solid #3b2e5a;
@@ -215,6 +262,17 @@
   padding: 10px 12px;
   font-size: 11px;
   color: #a78bfa;
+  line-height: 1.45;
+  margin-bottom: 14px;
+}
+
+.vp-balanced-note {
+  background: #172536;
+  border: 1px solid #1e3a5f;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 11px;
+  color: #93c5fd;
   line-height: 1.45;
   margin-bottom: 14px;
 }
@@ -228,12 +286,31 @@
   margin-bottom: 14px;
 }
 
+.vp-trade-block .block-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
 .vp-trade-block .block-title {
   font-size: 10px;
   color: #6b7280;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  margin-bottom: 10px;
+}
+
+.vp-setup-badge {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(96, 165, 250, 0.14);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  color: #93c5fd;
 }
 
 .vp-trade-row {
@@ -323,6 +400,8 @@
   white-space: nowrap;
   font-weight: bold;
 }
+.vp-now-marker--left { transform: translateX(0); }
+.vp-now-marker--right { transform: translateX(0); }
 
 /* Chart labels */
 .vp-labels-row-horizontal {
@@ -373,6 +452,33 @@
   font-size: 10px;
   color: #6b7280;
   font-family: monospace;
+}
+
+.vp-source-footer {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 10px;
+  color: #4b5563;
+  font-family: monospace;
+}
+
+/* ── Links ───────────────────────────────────── */
+.vp-links {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 4px;
+}
+.vp-link-btn {
+  font-size: 11px;
+  color: #60a5fa;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #1f2937;
+  border: 1px solid #374151;
+}
+.vp-link-btn:hover {
+  background: #374151;
 }
 
 /* ── Desktop scale-up ────────────────────────── */
