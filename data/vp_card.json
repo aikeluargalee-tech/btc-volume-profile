@@ -2,76 +2,61 @@
   "schema_version": "3.1",
   "vp_card": {
     "schema_version": "3.1",
-    "btc_price": 61271,
-    "poc": 59350,
-    "vah": 60650,
-    "val": 58750,
-    "consecutive_closes_outside_va": 3,
-    "closes_above_vah": 3,
+    "btc_price": 60229,
+    "poc": 60600,
+    "vah": 61000,
+    "val": 59050,
+    "consecutive_closes_outside_va": 0,
+    "closes_above_vah": 0,
     "closes_below_val": 0,
-    "last_excursion": "ABOVE",
-    "shape": "P",
-    "direction": "LONG",
-    "strategy_bias": "FOLLOW",
-    "trade_setups": [
-      {
-        "direction": "LONG",
-        "setup_type": "BREAKOUT_RETEST",
-        "entry": 60662,
-        "t1": 61600,
-        "t2": 62550,
-        "t1_label": "VAH + 0.5\u00d7VA",
-        "t2_label": "VAH + 1.0\u00d7VA",
-        "stop_loss": 60175,
-        "invalidation": 60600,
-        "rr_t1": 1.93,
-        "rr_t2": 3.88,
-        "status": "ACTIVE"
-      }
-    ],
+    "last_excursion": null,
+    "shape": "D",
+    "direction": "DUAL",
+    "strategy_bias": "WAIT",
+    "trade_setups": [],
     "session": "LONDON",
-    "touch_count_vah": 27,
-    "touch_count_val": 16,
-    "hvn_range": "59250-59550",
-    "adx": 24.2,
-    "size_recommendation": "STANDARD",
+    "touch_count_vah": 17,
+    "touch_count_val": 17,
+    "hvn_range": "59550-60500",
+    "adx": 20.0,
+    "size_recommendation": "SKIP",
     "amt_lockout": false,
     "profile_window_hours": 168,
-    "last_updated": "2026-12-01T10:52:30.321141+00:00",
-    "generated_at": "2026-12-01T10:52:30.321141+00:00",
+    "last_updated": "2026-12-02T08:49:40.566018+00:00",
+    "generated_at": "2026-12-02T08:49:40.566018+00:00",
     "verdict": {
-      "verdict": "BULLISH_ACCEPTANCE",
-      "status": "DEVELOPING",
-      "confidence": 65,
-      "bias": "LONG",
-      "price_location": "ABOVE_VAH",
-      "summary": "Price is holding above value with evidence of acceptance.",
+      "verdict": "BALANCED_ROTATION",
+      "status": "ONGOING",
+      "confidence": 0,
+      "bias": "NEUTRAL",
+      "price_location": "INSIDE_VALUE",
+      "summary": "Price is rotating inside the value area \u2014 no directional edge.",
       "evidence": [
-        "Price above VAH +$50 buffer",
-        "3+ consecutive 1h closes above VAH",
-        "Spot delta positive (+4.8%)"
+        "Price inside value area (VAL\u2013VAH)"
       ],
-      "warnings": [],
+      "warnings": [
+        "Range-bound conditions \u2014 wait for boundary test or breakout"
+      ],
       "confirmation_needed": [
-        "VAH must hold on pullback"
+        "Wait for clear acceptance outside VA or confirmed boundary rejection"
       ],
-      "invalidation": "Two hourly closes back inside value",
-      "target": "VAH + 0.5\u00d7VA / 1.0\u00d7VA expansion"
+      "invalidation": "N/A \u2014 no trade setup active",
+      "target": "N/A \u2014 no trade setup active"
     },
     "developing_poc": "flat",
-    "perp_delta_pct": 0.78,
-    "perp_buy_vol": 4684391200,
-    "perp_sell_vol": 4611620101,
-    "spot_delta_pct": 4.79,
-    "spot_buy_vol": 14284,
-    "spot_sell_vol": 12977,
-    "oi_current": 34421,
-    "oi_change_pct": -0.09,
-    "funding_rate": 0.0058,
-    "mark_price": 61241,
+    "perp_delta_pct": 2.55,
+    "perp_buy_vol": 3534103107,
+    "perp_sell_vol": 3358213669,
+    "spot_delta_pct": 5.11,
+    "spot_buy_vol": 10549,
+    "spot_sell_vol": 9524,
+    "oi_current": 33317,
+    "oi_change_pct": 0.5,
+    "funding_rate": 0.0048,
+    "mark_price": 60204,
     "noise_buffer": 50,
-    "spot_24h_vol": 27290,
-    "perp_24h_vol": 146145,
+    "spot_24h_vol": 20343,
+    "perp_24h_vol": 108039,
     "data_sources": {
       "spot": "binance_vision",
       "perp": "okx_swap"
@@ -211,157 +196,157 @@
       },
       {
         "price": 58600,
-        "volume": 1193,
+        "volume": 1096,
         "type": "normal"
       },
       {
         "price": 58650,
-        "volume": 1193,
+        "volume": 1096,
         "type": "normal"
       },
       {
         "price": 58700,
-        "volume": 1528,
+        "volume": 1302,
         "type": "normal"
       },
       {
         "price": 58750,
-        "volume": 1738,
-        "type": "val"
+        "volume": 1512,
+        "type": "normal"
       },
       {
         "price": 58800,
-        "volume": 1703,
+        "volume": 1477,
         "type": "normal"
       },
       {
         "price": 58850,
-        "volume": 1857,
+        "volume": 1631,
         "type": "normal"
       },
       {
         "price": 58900,
-        "volume": 1976,
+        "volume": 1688,
         "type": "normal"
       },
       {
         "price": 58950,
-        "volume": 1816,
+        "volume": 1293,
         "type": "normal"
       },
       {
         "price": 59000,
-        "volume": 1930,
+        "volume": 1342,
         "type": "normal"
       },
       {
         "price": 59050,
-        "volume": 2120,
-        "type": "normal"
+        "volume": 1451,
+        "type": "val"
       },
       {
         "price": 59100,
-        "volume": 2225,
+        "volume": 1556,
         "type": "normal"
       },
       {
         "price": 59150,
-        "volume": 2425,
+        "volume": 1756,
         "type": "normal"
       },
       {
         "price": 59200,
-        "volume": 2824,
+        "volume": 2156,
         "type": "normal"
       },
       {
         "price": 59250,
-        "volume": 3156,
-        "type": "hvn"
+        "volume": 2442,
+        "type": "normal"
       },
       {
         "price": 59300,
-        "volume": 3341,
-        "type": "hvn"
+        "volume": 2552,
+        "type": "normal"
       },
       {
         "price": 59350,
-        "volume": 3538,
-        "type": "poc"
+        "volume": 2804,
+        "type": "normal"
       },
       {
         "price": 59400,
-        "volume": 3103,
+        "volume": 2549,
         "type": "normal"
       },
       {
         "price": 59450,
-        "volume": 3292,
-        "type": "hvn"
+        "volume": 2730,
+        "type": "normal"
       },
       {
         "price": 59500,
-        "volume": 3123,
-        "type": "hvn"
+        "volume": 2711,
+        "type": "normal"
       },
       {
         "price": 59550,
-        "volume": 3112,
+        "volume": 2940,
         "type": "hvn"
       },
       {
         "price": 59600,
-        "volume": 2758,
+        "volume": 2676,
         "type": "normal"
       },
       {
         "price": 59650,
-        "volume": 2575,
-        "type": "normal"
-      },
-      {
-        "price": 59700,
         "volume": 2499,
         "type": "normal"
       },
       {
+        "price": 59700,
+        "volume": 2351,
+        "type": "normal"
+      },
+      {
         "price": 59750,
-        "volume": 2649,
+        "volume": 2559,
         "type": "normal"
       },
       {
         "price": 59800,
-        "volume": 2940,
-        "type": "normal"
+        "volume": 3054,
+        "type": "hvn"
       },
       {
         "price": 59850,
-        "volume": 3054,
-        "type": "normal"
+        "volume": 3154,
+        "type": "hvn"
       },
       {
         "price": 59900,
-        "volume": 2838,
+        "volume": 2798,
         "type": "normal"
       },
       {
         "price": 59950,
-        "volume": 2585,
+        "volume": 2531,
         "type": "normal"
       },
       {
         "price": 60000,
-        "volume": 2483,
+        "volume": 2258,
         "type": "normal"
       },
       {
         "price": 60050,
-        "volume": 2367,
+        "volume": 2142,
         "type": "normal"
       },
       {
         "price": 60100,
-        "volume": 1962,
+        "volume": 1927,
         "type": "normal"
       },
       {
@@ -371,137 +356,137 @@
       },
       {
         "price": 60200,
-        "volume": 2002,
+        "volume": 2048,
         "type": "normal"
       },
       {
         "price": 60250,
-        "volume": 1799,
+        "volume": 1796,
         "type": "normal"
       },
       {
         "price": 60300,
-        "volume": 1681,
+        "volume": 1694,
         "type": "normal"
       },
       {
         "price": 60350,
-        "volume": 2032,
+        "volume": 2044,
         "type": "normal"
       },
       {
         "price": 60400,
-        "volume": 2282,
+        "volume": 2451,
         "type": "normal"
       },
       {
         "price": 60450,
-        "volume": 2649,
-        "type": "normal"
+        "volume": 2898,
+        "type": "hvn"
       },
       {
         "price": 60500,
-        "volume": 2571,
-        "type": "normal"
+        "volume": 2868,
+        "type": "hvn"
       },
       {
         "price": 60550,
-        "volume": 2472,
+        "volume": 2851,
         "type": "normal"
       },
       {
         "price": 60600,
-        "volume": 2525,
-        "type": "normal"
+        "volume": 3179,
+        "type": "poc"
       },
       {
         "price": 60650,
-        "volume": 2141,
-        "type": "vah"
+        "volume": 2860,
+        "type": "normal"
       },
       {
         "price": 60700,
-        "volume": 1934,
+        "volume": 2605,
         "type": "normal"
       },
       {
         "price": 60750,
-        "volume": 2054,
+        "volume": 2725,
         "type": "normal"
       },
       {
         "price": 60800,
-        "volume": 1862,
+        "volume": 2464,
         "type": "normal"
       },
       {
         "price": 60850,
-        "volume": 1625,
+        "volume": 2226,
         "type": "normal"
       },
       {
         "price": 60900,
-        "volume": 1581,
+        "volume": 1993,
         "type": "normal"
       },
       {
         "price": 60950,
-        "volume": 1581,
+        "volume": 1993,
         "type": "normal"
       },
       {
         "price": 61000,
-        "volume": 1067,
-        "type": "normal"
+        "volume": 1414,
+        "type": "vah"
       },
       {
         "price": 61050,
-        "volume": 825,
+        "volume": 1172,
         "type": "normal"
       },
       {
         "price": 61100,
-        "volume": 633,
+        "volume": 980,
         "type": "normal"
       },
       {
         "price": 61150,
-        "volume": 414,
+        "volume": 789,
         "type": "normal"
       },
       {
         "price": 61200,
-        "volume": 414,
+        "volume": 799,
         "type": "normal"
       },
       {
         "price": 61250,
-        "volume": 414,
+        "volume": 710,
         "type": "normal"
       },
       {
         "price": 61300,
-        "volume": 516,
+        "volume": 811,
         "type": "normal"
       },
       {
         "price": 61350,
-        "volume": 436,
+        "volume": 716,
         "type": "normal"
       },
       {
         "price": 61400,
-        "volume": 629,
+        "volume": 828,
         "type": "normal"
       },
       {
         "price": 61450,
-        "volume": 629,
+        "volume": 723,
         "type": "normal"
       },
       {
         "price": 61500,
-        "volume": 751,
+        "volume": 845,
         "type": "normal"
       },
       {
@@ -576,6 +561,6 @@
       }
     ],
     "bin_size": 50,
-    "max_volume": 3538
+    "max_volume": 3179
   }
 }
